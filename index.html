@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h2>🌤 Weather App</h2>
+
+  <form onsubmit="getWeather(event)">
+    <input type="text" id="city" placeholder="Enter city">
+    <button type="submit">Search</button>
+  </form>
+
+  <div class="weather" id="weatherBox">
+    <h1 id="temp">--°C</h1>
+    <h3 id="place">City</h3>
+    <p id="desc">Weather</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
